@@ -1,0 +1,147 @@
+{
+  "id": "root",
+  "label": "Vitamins in Human Body",
+  "summary": "Essential micronutrients required for normal metabolic function, growth, and overall health, typically obtained through diet. They are vital for diverse bodily processes, including energy production, immune defense, and cellular repair, playing a crucial role in preventing various diseases and maintaining overall well-being.",
+  "color": "#93C5FD",
+  "size": "large",
+  "children": [
+    {
+      "id": "dietary-sources",
+      "label": "Dietary Sources",
+      "summary": "Vitamins are obtained from various food sources including fruits, vegetables, meat, dairy, grains, and fortified products. Different foods provide different vitamins, making a varied diet essential for adequate vitamin intake.",
+      "color": "#86EFAC",
+      "children": [
+        {
+          "id": "fruits-vegetables",
+          "label": "Fruits & Vegetables",
+          "summary": "Rich sources of vitamins A, C, K, and folate. Citrus fruits provide vitamin C, leafy greens offer vitamin K, and orange vegetables are high in vitamin A precursors.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "meat-dairy",
+          "label": "Meat & Dairy",
+          "summary": "Primary sources of vitamins B12, D, and A. Meat provides B-complex vitamins, while dairy products are fortified with vitamins A and D.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "grains-fortified",
+          "label": "Grains & Fortified",
+          "summary": "Whole grains provide B vitamins, particularly thiamin, niacin, and folate. Many grain products are fortified with additional vitamins to prevent deficiencies.",
+          "color": "#FCD34D"
+        }
+      ]
+    },
+    {
+      "id": "health-impact",
+      "label": "Health Impact & Balance",
+      "summary": "Maintaining adequate vitamin levels is crucial, as both deficiencies (hypovitaminosis) and excesses (hypervitaminolsis) can lead to health problems. These imbalances can manifest in a range of symptoms and conditions, significantly affecting long-term health and quality of life if not addressed.",
+      "color": "#86EFAC",
+      "children": [
+        {
+          "id": "deficiency",
+          "label": "Deficiency",
+          "summary": "Vitamin deficiency can lead to various health issues including scurvy (vitamin C), rickets (vitamin D), beriberi (vitamin B1), and night blindness (vitamin A).",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "excess",
+          "label": "Excess",
+          "summary": "Excessive vitamin intake, particularly of fat-soluble vitamins, can be toxic. Hypervitaminosis A can cause liver damage, while excess vitamin D can lead to calcium deposits.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "vitamink",
+          "label": "Vitamin K",
+          "summary": "Essential for blood clotting and bone health. Deficiency is rare but can cause bleeding disorders. Found in leafy greens and produced by gut bacteria.",
+          "color": "#E9D5FF"
+        }
+      ]
+    },
+    {
+      "id": "key-roles",
+      "label": "Key Bodily Roles",
+      "summary": "Vitamins perform essential functions including energy metabolism, immune system support, antioxidant protection, bone health maintenance, and cellular repair processes.",
+      "color": "#86EFAC",
+      "children": [
+        {
+          "id": "energy-metabolism",
+          "label": "Energy Metabolism",
+          "summary": "B-complex vitamins play crucial roles in converting food into energy. They act as coenzymes in metabolic pathways that break down carbohydrates, fats, and proteins.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "immune-support",
+          "label": "Immune Support",
+          "summary": "Vitamins A, C, D, and E are essential for immune function. They support white blood cell production, antibody formation, and protection against oxidative stress.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "bone-health",
+          "label": "Bone Health",
+          "summary": "Vitamins D and K are critical for calcium absorption and bone mineralization. Vitamin D regulates calcium levels while vitamin K activates proteins needed for bone formation.",
+          "color": "#FCD34D"
+        },
+        {
+          "id": "antioxidant-protection",
+          "label": "Antioxidant Protection",
+          "summary": "Vitamins C and E act as antioxidants, protecting cells from damage by free radicals. This protection helps prevent chronic diseases and supports overall cellular health.",
+          "color": "#FCD34D"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "label": "Vitamin Classification",
+      "summary": "Vitamins are primarily classified based on their solubility in fats or water, which dictates their absorption, storage, and excretion mechanisms in the body. This fundamental distinction influences dietary intake recommendations, potential for toxicity, and how they are utilized by different physiological systems.",
+      "color": "#86EFAC",
+      "children": [
+        {
+          "id": "fat-soluble",
+          "label": "Fat-Soluble Vitamins",
+          "summary": "Vitamins A, D, E, and K are fat-soluble. They are absorbed with dietary fats, stored in liver and fatty tissues, and can accumulate to toxic levels if consumed excessively.",
+          "color": "#FCD34D",
+          "children": [
+            {
+              "id": "vitamin-a",
+              "label": "Vitamin A",
+              "summary": "Essential for vision, immune function, and cell growth. Found in liver, dairy, and as beta-carotene in orange vegetables. Deficiency causes night blindness.",
+              "color": "#E9D5FF"
+            },
+            {
+              "id": "vitamin-d",
+              "label": "Vitamin D",
+              "summary": "Critical for calcium absorption and bone health. Synthesized in skin from sunlight exposure. Deficiency leads to rickets in children and osteomalacia in adults.",
+              "color": "#E9D5FF"
+            },
+            {
+              "id": "vitamin-e",
+              "label": "Vitamin E",
+              "summary": "Powerful antioxidant protecting cell membranes from oxidative damage. Found in nuts, seeds, and vegetable oils. Deficiency is rare but affects nerve and muscle function.",
+              "color": "#E9D5FF"
+            }
+          ]
+        },
+        {
+          "id": "water-soluble",
+          "label": "Water-Soluble Vitamins",
+          "summary": "B-complex vitamins and vitamin C are water-soluble. They are not stored significantly in the body and excess amounts are excreted in urine, requiring regular dietary intake.",
+          "color": "#FCD34D",
+          "children": [
+            {
+              "id": "vitamin-c",
+              "label": "Vitamin C",
+              "summary": "Essential for collagen synthesis, immune function, and iron absorption. Found in citrus fruits and vegetables. Deficiency causes scurvy with symptoms of bleeding and poor wound healing.",
+              "color": "#E9D5FF"
+            },
+            {
+              "id": "b-complex",
+              "label": "B-Complex Vitamins",
+              "summary": "Group of eight vitamins (B1, B2, B3, B5, B6, B7, B9, B12) essential for energy metabolism, nervous system function, and red blood cell formation. Found in whole grains, meat, and legumes.",
+              "color": "#E9D5FF"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
